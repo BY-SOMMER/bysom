@@ -50,7 +50,7 @@
         "danog/ipc": "^1",
         "amphp/log": "^2",
         "danog/loop": "^1.1.1",
-        "phpseclib/phpseclib": "^3.0.41",
+        "phpseclib/phpseclib": "^3.0.41 || ^4.0.0",
         "amphp/redis": "^2.0.1",
         "psr/http-factory": "^1.1.0",
         "psr/log": "^3",
